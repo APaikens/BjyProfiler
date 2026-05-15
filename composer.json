@@ -23,8 +23,8 @@
         }
     ],
     "require": {
-        "php": ">=8.4",
-        "scoumbourdis/laminas-db": "^2.21"
+        "php": "8.5.*",
+        "laminas/laminas-db": "dev-I-51993"
     },
     "autoload": {
         "psr-4": {
