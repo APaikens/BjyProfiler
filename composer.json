@@ -17,14 +17,10 @@
         }
     ],
     "repositories": [
-        {
-            "type": "vcs",
-            "url": "https://github.com/scoumbourdis/laminas-db"
-        }
     ],
     "require": {
         "php": ">=8.4",
-        "scoumbourdis/laminas-db": "^2.21"
+        "laminas/laminas-db": "^2.22"
     },
     "autoload": {
         "psr-4": {
